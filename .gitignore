@@ -6,3 +6,4 @@ models/berturk/
 reports/results/eval_subset.parquet
 ~$*
 .streamlit/secrets.toml
+reports/results/streamlit_log.txt
