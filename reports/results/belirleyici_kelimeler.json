@@ -1,0 +1,44 @@
+{
+ "Negative": [
+  "en kötü",
+  "pişman oldum",
+  "tavsiye etmiyorum",
+  "memnun değilim",
+  "beğenmedim",
+  "kullanışlı değil",
+  "gibi çıkmadı",
+  "etmiyorum",
+  "aq",
+  "çok kötü",
+  "oç",
+  "sokam"
+ ],
+ "Notr": [
+  "daha sonra",
+  "böylece",
+  "genellikle",
+  "kâr",
+  "200",
+  "sitesi",
+  "tarafından",
+  "pek çok",
+  "daha çok",
+  "sağlar",
+  "nulla",
+  "sayfası"
+ ],
+ "Positive": [
+  "çok iyi",
+  "tavsiye ederim",
+  "10 10",
+  "tavsiye ediyorum",
+  "çok güzel",
+  "filme kötü",
+  "en iyi",
+  "daha ne",
+  "rahatsız etmiyor",
+  "güzel ürün",
+  "teşekkürler",
+  "karşılıyor"
+ ]
+}

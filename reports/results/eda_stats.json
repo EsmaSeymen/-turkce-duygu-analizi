@@ -1,0 +1,45 @@
+{
+  "ham_egitim": 440679,
+  "ham_test": 48965,
+  "temiz_egitim": 438885,
+  "temiz_test": 48560,
+  "cikarilan_tekrar_veya_bos_egitim": 1794,
+  "cikarilan_sizinti_veya_tekrar_test": 405,
+  "egitim_etiket": {
+    "Olumlu": 234724,
+    "Nötr": 153618,
+    "Olumsuz": 50543
+  },
+  "test_etiket": {
+    "Olumlu": 25937,
+    "Nötr": 17042,
+    "Olumsuz": 5581
+  },
+  "kaynak_etiket": {
+    "Nötr": {
+      "HUMIR": 0,
+      "magaza_yorumlari": 0,
+      "random": 445,
+      "tweet-pn": 0,
+      "urun_yorumlari": 0,
+      "wiki": 153173
+    },
+    "Olumlu": {
+      "HUMIR": 28954,
+      "magaza_yorumlari": 3646,
+      "random": 0,
+      "tweet-pn": 5491,
+      "urun_yorumlari": 196633,
+      "wiki": 0
+    },
+    "Olumsuz": {
+      "HUMIR": 29074,
+      "magaza_yorumlari": 3758,
+      "random": 0,
+      "tweet-pn": 4432,
+      "urun_yorumlari": 13279,
+      "wiki": 0
+    }
+  },
+  "medyan_kelime": 12.0
+}

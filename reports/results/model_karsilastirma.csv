@@ -1,0 +1,5 @@
+﻿Model,Doğruluk,Makro F1,Olumsuz F1,Nötr F1,Olumlu F1,Eğitim süresi (sn),Tahmin (ms/örnek)
+Naive Bayes (TF-IDF kelime),0.9273,0.882,0.7332,0.976,0.9367,51.9,0.083
+Lojistik Regresyon (TF-IDF kelime+karakter),0.9552,0.9254,0.822,0.9962,0.9581,542.0,0.5266
+Doğrusal SVM (TF-IDF kelime+karakter),0.9603,0.9319,0.8356,0.9967,0.9633,780.3,0.3818
+DistilBERTurk (ince ayar),0.9082,0.8639,0.6864,0.9941,0.9113,4511.8,36.325

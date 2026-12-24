@@ -1,0 +1,116 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 13/100 [00:00<00:01, 78.51it/s]Loading weights:  21%|██        | 21/100 [00:00<00:01, 69.04it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 286.80it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: dbmdz/distilbert-base-turkish-cased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_transform.weight  | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 1 adım 20/564 kayıp=1.0563 geçen=167sn
+epoch 1 adım 40/564 kayıp=0.8691 geçen=251sn
+epoch 1 adım 60/564 kayıp=0.5961 geçen=316sn
+epoch 1 adım 80/564 kayıp=0.4777 geçen=379sn
+epoch 1 adım 100/564 kayıp=0.3960 geçen=442sn
+epoch 1 adım 120/564 kayıp=0.3168 geçen=507sn
+epoch 1 adım 140/564 kayıp=0.3273 geçen=578sn
+epoch 1 adım 160/564 kayıp=0.3009 geçen=680sn
+epoch 1 adım 180/564 kayıp=0.3374 geçen=780sn
+epoch 1 adım 200/564 kayıp=0.2507 geçen=899sn
+epoch 1 adım 220/564 kayıp=0.2717 geçen=1021sn
+epoch 1 adım 240/564 kayıp=0.3734 geçen=1132sn
+epoch 1 adım 260/564 kayıp=0.2290 geçen=1240sn
+epoch 1 adım 280/564 kayıp=0.1786 geçen=1352sn
+epoch 2 adım 300/564 kayıp=0.2446 geçen=1425sn
+epoch 2 adım 320/564 kayıp=0.1599 geçen=1500sn
+epoch 2 adım 340/564 kayıp=0.2363 geçen=1587sn
+epoch 2 adım 360/564 kayıp=0.1502 geçen=1685sn
+epoch 2 adım 380/564 kayıp=0.2081 geçen=1781sn
+epoch 2 adım 400/564 kayıp=0.2191 geçen=1846sn
+epoch 2 adım 420/564 kayıp=0.2049 geçen=1908sn
+epoch 2 adım 440/564 kayıp=0.2068 geçen=1979sn
+epoch 2 adım 460/564 kayıp=0.2129 geçen=2050sn
+epoch 2 adım 480/564 kayıp=0.1436 geçen=4176sn
+epoch 2 adım 500/564 kayıp=0.2069 geçen=4259sn
+epoch 2 adım 520/564 kayıp=0.1391 geçen=4340sn
+epoch 2 adım 540/564 kayıp=0.1737 geçen=4424sn
+epoch 2 adım 560/564 kayıp=0.2182 geçen=4501sn
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.00it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.00it/s]
+{
+ "egitim_ornegi": 4500,
+ "epoch": 2,
+ "max_len": 48,
+ "egitim_suresi_sn": 4511.8,
+ "tahmin_ms_ornek": 36.325,
+ "alt_kume_test": {
+  "accuracy": 0.9082,
+  "macro_f1": 0.8639,
+  "per_class": {
+   "Negative": {
+    "precision": 0.5733722060252673,
+    "recall": 0.855072463768116,
+    "f1-score": 0.6864456079115765,
+    "support": 690.0
+   },
+   "Notr": {
+    "precision": 0.9928943628612033,
+    "recall": 0.9952516619183286,
+    "f1-score": 0.9940716148921034,
+    "support": 2106.0
+   },
+   "Positive": {
+    "precision": 0.9660957707095421,
+    "recall": 0.862402496099844,
+    "f1-score": 0.9113089350478074,
+    "support": 3205.0
+   },
+   "accuracy": 0.9081819696717214,
+   "macro avg": {
+    "precision": 0.8441207798653375,
+    "recall": 0.904242207262096,
+    "f1-score": 0.8639420526171625,
+    "support": 6001.0
+   },
+   "weighted avg": {
+    "precision": 0.9303448251070173,
+    "recall": 0.9081819696717214,
+    "f1-score": 0.9144988214047626,
+    "support": 6001.0
+   }
+  }
+ },
+ "kaynak_bazli": {
+  "HUMIR": {
+   "n": 779,
+   "accuracy": 0.7779
+  },
+  "magaza_yorumlari": {
+   "n": 99,
+   "accuracy": 0.8283
+  },
+  "random": {
+   "n": 3,
+   "accuracy": 0.0
+  },
+  "tweet-pn": {
+   "n": 118,
+   "accuracy": 0.5847
+  },
+  "urun_yorumlari": {
+   "n": 2899,
+   "accuracy": 0.8958
+  },
+  "wiki": {
+   "n": 2103,
+   "accuracy": 0.9967
+  }
+ }
+}

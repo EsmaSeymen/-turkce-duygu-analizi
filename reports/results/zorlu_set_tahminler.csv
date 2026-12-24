@@ -1,0 +1,35 @@
+﻿text,label,kategori,TF-IDF + Lojistik Regresyon,DistilBERTurk (ince ayar)
+Ürün salı günü kargoya verildi ve perşembe teslim alındı.,Notr,nötr-yorum,Positive,Notr
+Kutunun içinden şarj kablosu ve kullanım kılavuzu çıktı.,Notr,nötr-yorum,Positive,Notr
+Telefonun rengi siyah ve hafızası 128 GB.,Notr,nötr-yorum,Positive,Positive
+Siparişi akşam saat dokuzda verdim.,Notr,nötr-yorum,Positive,Positive
+Bu ürünü annem için aldım.,Notr,nötr-yorum,Positive,Positive
+Paket iki parça halinde geldi.,Notr,nötr-yorum,Positive,Notr
+Film yaklaşık iki saat sürüyor.,Notr,nötr-yorum,Negative,Notr
+Mağaza Kadıköy'de bulunuyor.,Notr,nötr-yorum,Positive,Notr
+Kargo firması Yurtiçi idi.,Notr,nötr-yorum,Positive,Notr
+Ürünün garanti süresi iki yıl.,Notr,nötr-yorum,Positive,Notr
+"Hiç fena değil, beklediğimden iyi çıktı.",Positive,olumsuzlama,Positive,Negative
+Kötü değil ama süper de değil.,Notr,olumsuzlama,Positive,Negative
+Bu fiyata daha iyisini bulamazsınız.,Positive,olumsuzlama,Positive,Negative
+Hiç memnun kalmadım.,Negative,olumsuzlama,Negative,Positive
+Beğenmedim desem yalan olur.,Positive,olumsuzlama,Negative,Negative
+Kesinlikle tavsiye etmiyorum.,Negative,olumsuzlama,Negative,Negative
+Bir daha asla almam.,Negative,olumsuzlama,Negative,Negative
+"Sorunsuz çalışıyor, şikayetim yok.",Positive,olumsuzlama,Positive,Negative
+Harika! Üç günde bozuldu.,Negative,ironi,Negative,Positive
+"Ne güzel, kargo yine bir haftada geldi.",Negative,ironi,Positive,Positive
+"Tebrikler, müşteri hizmetlerine bir türlü ulaşılamıyor.",Negative,ironi,Negative,Notr
+"Mükemmel bir ürün, çöpe atmak için.",Negative,ironi,Positive,Positive
+"Süper hızlı kargo, sadece on beş gün sürdü.",Negative,ironi,Positive,Positive
+"Bayıldım, tam bir hayal kırıklığı.",Negative,ironi,Negative,Negative
+çok iyi ya bayıldımmm,Positive,gunluk-dil,Positive,Positive
+berbat ötesi parama yazık,Negative,gunluk-dil,Negative,Negative
+cok guzel urun herkese tavsiye ederim,Positive,gunluk-dil,Positive,Positive
+rezalet bi daha almam,Negative,gunluk-dil,Negative,Negative
+eh işte idare eder,Notr,gunluk-dil,Negative,Negative
+👍👍 harika,Positive,gunluk-dil,Positive,Positive
+Ekranı çok güzel ama bataryası berbat.,Negative,karisik,Negative,Negative
+Kargo geç geldi ama ürün çok kaliteli.,Positive,karisik,Positive,Positive
+Fiyatı yüksek fakat kesinlikle değiyor.,Positive,karisik,Positive,Positive
+"Tasarımı şık, performansı ise vasat.",Negative,karisik,Negative,Positive

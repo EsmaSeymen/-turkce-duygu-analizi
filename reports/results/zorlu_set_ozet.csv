@@ -1,0 +1,13 @@
+﻿Model,Kategori,Doğruluk
+TF-IDF + Lojistik Regresyon,gunluk-dil,0.8333333333333334
+TF-IDF + Lojistik Regresyon,ironi,0.5
+TF-IDF + Lojistik Regresyon,karisik,1.0
+TF-IDF + Lojistik Regresyon,nötr-yorum,0.0
+TF-IDF + Lojistik Regresyon,olumsuzlama,0.75
+TF-IDF + Lojistik Regresyon,TOPLAM,0.5294117647058824
+DistilBERTurk (ince ayar),gunluk-dil,0.8333333333333334
+DistilBERTurk (ince ayar),ironi,0.16666666666666666
+DistilBERTurk (ince ayar),karisik,0.75
+DistilBERTurk (ince ayar),nötr-yorum,0.7
+DistilBERTurk (ince ayar),olumsuzlama,0.25
+DistilBERTurk (ince ayar),TOPLAM,0.5294117647058824

@@ -1,0 +1,22 @@
+{
+  "HUMIR": {
+    "n": 6323,
+    "accuracy": 0.8306,
+    "macro_f1": 0.8298
+  },
+  "magaza_yorumlari": {
+    "n": 811,
+    "accuracy": 0.8434,
+    "macro_f1": 0.843
+  },
+  "tweet-pn": {
+    "n": 1092,
+    "accuracy": 0.5375,
+    "macro_f1": 0.5052
+  },
+  "urun_yorumlari": {
+    "n": 23292,
+    "accuracy": 0.9311,
+    "macro_f1": 0.7714
+  }
+}

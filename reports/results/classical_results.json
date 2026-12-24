@@ -1,0 +1,262 @@
+{
+  "Naive Bayes (TF-IDF kelime)": {
+    "egitim_suresi_sn": 51.9,
+    "tahmin_ms_ornek": 0.083,
+    "tam_test": {
+      "accuracy": 0.9241,
+      "macro_f1": 0.8784,
+      "per_class": {
+        "Negative": {
+          "precision": 0.7437279316112246,
+          "recall": 0.7170757928686615,
+          "f1-score": 0.7301587301587301,
+          "support": 5581.0
+        },
+        "Notr": {
+          "precision": 0.9582619618590842,
+          "recall": 0.98480225325666,
+          "f1-score": 0.9713508507929158,
+          "support": 17042.0
+        },
+        "Positive": {
+          "precision": 0.9385934151568284,
+          "recall": 0.9287504337433011,
+          "f1-score": 0.9336459827138484,
+          "support": 25937.0
+        },
+        "accuracy": 0.9240939044481055,
+        "macro avg": {
+          "precision": 0.8801944362090457,
+          "recall": 0.8768761599562076,
+          "f1-score": 0.8783851878884982,
+          "support": 48560.0
+        },
+        "weighted avg": {
+          "precision": 0.9231001513436453,
+          "recall": 0.9240939044481055,
+          "f1-score": 0.9234916170897411,
+          "support": 48560.0
+        }
+      }
+    },
+    "alt_kume_test": {
+      "accuracy": 0.9273,
+      "macro_f1": 0.882,
+      "per_class": {
+        "Negative": {
+          "precision": 0.7375366568914956,
+          "recall": 0.7289855072463768,
+          "f1-score": 0.7332361516034985,
+          "support": 690.0
+        },
+        "Notr": {
+          "precision": 0.9686623012160898,
+          "recall": 0.98338081671415,
+          "f1-score": 0.9759660697455231,
+          "support": 2106.0
+        },
+        "Positive": {
+          "precision": 0.9402703552342031,
+          "recall": 0.9332293291731669,
+          "f1-score": 0.9367366113373004,
+          "support": 3205.0
+        },
+        "accuracy": 0.9273454424262623,
+        "macro avg": {
+          "precision": 0.8821564377805963,
+          "recall": 0.8818652177112312,
+          "f1-score": 0.8819796108954406,
+          "support": 6001.0
+        },
+        "weighted avg": {
+          "precision": 0.9269237773940739,
+          "recall": 0.9273454424262623,
+          "f1-score": 0.9271052036038215,
+          "support": 6001.0
+        }
+      }
+    }
+  },
+  "Lojistik Regresyon (TF-IDF kelime+karakter)": {
+    "egitim_suresi_sn": 542.0,
+    "tahmin_ms_ornek": 0.5266,
+    "tam_test": {
+      "accuracy": 0.9559,
+      "macro_f1": 0.9268,
+      "per_class": {
+        "Negative": {
+          "precision": 0.7924217462932455,
+          "recall": 0.8618527145672819,
+          "f1-score": 0.8256801991245387,
+          "support": 5581.0
+        },
+        "Notr": {
+          "precision": 0.9945019594080833,
+          "recall": 0.9977115362046708,
+          "f1-score": 0.996104162394915,
+          "support": 17042.0
+        },
+        "Positive": {
+          "precision": 0.968967825778758,
+          "recall": 0.948644793152639,
+          "f1-score": 0.9586986167932983,
+          "support": 25937.0
+        },
+        "accuracy": 0.9558896210873147,
+        "macro avg": {
+          "precision": 0.9186305104933622,
+          "recall": 0.9360696813081972,
+          "f1-score": 0.9268276594375839,
+          "support": 48560.0
+        },
+        "weighted avg": {
+          "precision": 0.9576385225601071,
+          "recall": 0.9558896210873147,
+          "f1-score": 0.9565381867919269,
+          "support": 48560.0
+        }
+      }
+    },
+    "alt_kume_test": {
+      "accuracy": 0.9552,
+      "macro_f1": 0.9254,
+      "per_class": {
+        "Negative": {
+          "precision": 0.7901069518716578,
+          "recall": 0.8565217391304348,
+          "f1-score": 0.8219749652294854,
+          "support": 690.0
+        },
+        "Notr": {
+          "precision": 0.9947916666666666,
+          "recall": 0.9976258309591642,
+          "f1-score": 0.9962067330488383,
+          "support": 2106.0
+        },
+        "Positive": {
+          "precision": 0.967844635466412,
+          "recall": 0.9485179407176287,
+          "f1-score": 0.9580838323353293,
+          "support": 3205.0
+        },
+        "accuracy": 0.955174137643726,
+        "macro avg": {
+          "precision": 0.9175810846682455,
+          "recall": 0.9342218369357426,
+          "f1-score": 0.9254218435378844,
+          "support": 6001.0
+        },
+        "weighted avg": {
+          "precision": 0.9568650397369264,
+          "recall": 0.955174137643726,
+          "f1-score": 0.95581282926911,
+          "support": 6001.0
+        }
+      }
+    },
+    "kaynak_bazli": {
+      "HUMIR": {
+        "n": 6323,
+        "accuracy": 0.914
+      },
+      "magaza_yorumlari": {
+        "n": 811,
+        "accuracy": 0.8804
+      },
+      "random": {
+        "n": 40,
+        "accuracy": 0.775
+      },
+      "tweet-pn": {
+        "n": 1092,
+        "accuracy": 0.7802
+      },
+      "urun_yorumlari": {
+        "n": 23292,
+        "accuracy": 0.9475
+      },
+      "wiki": {
+        "n": 17002,
+        "accuracy": 0.9982
+      }
+    }
+  },
+  "Doğrusal SVM (TF-IDF kelime+karakter)": {
+    "egitim_suresi_sn": 780.3,
+    "tahmin_ms_ornek": 0.3818,
+    "tam_test": {
+      "accuracy": 0.9613,
+      "macro_f1": 0.9337,
+      "per_class": {
+        "Negative": {
+          "precision": 0.8445689499367431,
+          "recall": 0.83730514244759,
+          "f1-score": 0.840921360446284,
+          "support": 5581.0
+        },
+        "Notr": {
+          "precision": 0.9949622166246851,
+          "recall": 0.9966553221452881,
+          "f1-score": 0.9958080497171167,
+          "support": 17042.0
+        },
+        "Positive": {
+          "precision": 0.9639775003852674,
+          "recall": 0.9646836565524155,
+          "f1-score": 0.9643304491935328,
+          "support": 25937.0
+        },
+        "accuracy": 0.9612644151565074,
+        "macro avg": {
+          "precision": 0.9345028889822319,
+          "recall": 0.9328813737150979,
+          "f1-score": 0.9336866197856445,
+          "support": 48560.0
+        },
+        "weighted avg": {
+          "precision": 0.9611278795882934,
+          "recall": 0.9612644151565074,
+          "f1-score": 0.9611940229955205,
+          "support": 48560.0
+        }
+      }
+    },
+    "alt_kume_test": {
+      "accuracy": 0.9603,
+      "macro_f1": 0.9319,
+      "per_class": {
+        "Negative": {
+          "precision": 0.8350217076700435,
+          "recall": 0.836231884057971,
+          "f1-score": 0.835626357711803,
+          "support": 690.0
+        },
+        "Notr": {
+          "precision": 0.99667616334283,
+          "recall": 0.99667616334283,
+          "f1-score": 0.99667616334283,
+          "support": 2106.0
+        },
+        "Positive": {
+          "precision": 0.9634831460674157,
+          "recall": 0.963182527301092,
+          "f1-score": 0.9633328132313933,
+          "support": 3205.0
+        },
+        "accuracy": 0.9603399433427762,
+        "macro avg": {
+          "precision": 0.9317270056934297,
+          "recall": 0.9320301915672977,
+          "f1-score": 0.9318784447620088,
+          "support": 6001.0
+        },
+        "weighted avg": {
+          "precision": 0.9603613500147303,
+          "recall": 0.9603399433427762,
+          "f1-score": 0.9603505837739976,
+          "support": 6001.0
+        }
+      }
+    }
+  }
+}
