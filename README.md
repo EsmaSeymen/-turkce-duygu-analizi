@@ -66,6 +66,8 @@ turkce-duygu-analizi/
 
 ## Kurulum ve çalıştırma
 
+**Windows için en kolay yol:** `baslat.bat` dosyasına çift tıklayın. Sanal ortam yoksa kurar, ardından uygulamayı tarayıcıda açar.
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate            # Linux/macOS: source .venv/bin/activate
